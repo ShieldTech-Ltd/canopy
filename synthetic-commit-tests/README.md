@@ -1,3 +1,3 @@
 # Synthetic commit test
 
-Test commit 247 of 250. This folder contains test data only.
+Test commit 248 of 250. This folder contains test data only.
